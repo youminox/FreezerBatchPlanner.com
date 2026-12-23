@@ -18,6 +18,7 @@ export async function GET(
       { path: "/", priority: "1.0" },
       ...CLUSTERS.map((c) => ({ path: `/${c.slug}/`, priority: "0.9" })),
       { path: "/about/", priority: "0.6" },
+      { path: "/carlos-eden-lingan-borja/", priority: "0.7" },
       { path: "/amazon-affiliate-disclosure/", priority: "0.4" },
       { path: "/privacy-policy/", priority: "0.4" },
       { path: "/terms-of-service/", priority: "0.4" },

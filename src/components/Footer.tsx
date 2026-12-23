@@ -3,7 +3,6 @@ import {
   CLUSTERS,
   OWNER_EMAIL,
   OWNER_LOCATION,
-  OWNER_NAME,
   SITE_DOMAIN,
 } from "@/lib/site";
 
@@ -85,8 +84,14 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col gap-2 border-t border-slate-800 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} · Owned and operated by{" "}
-            <strong className="text-slate-300">{OWNER_NAME}</strong> ({OWNER_LOCATION})
+            © {new Date().getFullYear()} {SITE_DOMAIN} · This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-teal-400 underline-offset-4 hover:text-teal-300"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . ({OWNER_LOCATION})
           </p>
           <p>
             Contact:{" "}
